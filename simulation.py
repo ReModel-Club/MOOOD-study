@@ -55,7 +55,7 @@ simulation = html.Div([
                             0,
                             2,
                             step=1,
-                            value=1,
+                            value=2,    # this was my change
                             marks=None,
                             id='warm_up_time',
                             tooltip={"placement": "bottom", "always_visible": True}
